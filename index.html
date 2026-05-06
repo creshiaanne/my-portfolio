@@ -4,39 +4,73 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Creshia Anne Garnier — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="hero">
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="container">
+      <span class="nav-logo">Creshia Anne Garnier</span>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="about">
     <div class="container">
       <img src="Gamier_Creshia_1x1Photo.png" alt="Creshia Anne Garnier" class="hero-avatar">
+      <p class="hero-greeting">Hi, I'm</p>
       <h1 class="hero-name">Creshia Anne Garnier</h1>
-      <p class="hero-title">CS Student · FEU Tech</p>
+      <p class="hero-title">CS Student · FEU Institute of Technology</p>
       <p class="hero-bio">
-        I'm a CS student at FEU Institute of Technology passionate about learning and building real projects. Currently exploring web development, databases, and algorithms.
+        Passionate about learning and building real projects. Currently exploring web development, databases, and algorithms.
       </p>
       <div class="hero-links">
         <a href="https://github.com/creshiaanne" class="btn btn-primary" target="_blank">GitHub</a>
-        <a href="#" class="btn btn-secondary" target="_blank">LinkedIn</a>
+        <a href="mailto:creshiaannegamier@gmail.com" class="btn btn-secondary">Contact Me</a>
       </div>
     </div>
   </header>
 
-  <section class="projects">
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-badge">HTML & CSS</div>
+        <div class="skill-badge">Python</div>
+        <div class="skill-badge">Java</div>
+        <div class="skill-badge">SQL / PL/SQL</div>
+        <div class="skill-badge">Algorithms</div>
+        <div class="skill-badge">Git & GitHub</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
     <div class="container">
       <h2 class="section-title">Projects</h2>
       <div class="projects-grid">
 
         <div class="project-card">
+          <div class="project-tag">Web</div>
           <h3 class="project-name">Portfolio Website</h3>
           <p class="project-description">
             My first web project, built with HTML and CSS and deployed live on Vercel.
           </p>
-          <a href="#" class="project-link" target="_blank">View on GitHub →</a>
+          <a href="https://github.com/creshiaanne/my-portfolio" class="project-link" target="_blank">View on GitHub →</a>
         </div>
 
         <div class="project-card">
+          <div class="project-tag">Academic</div>
           <h3 class="project-name">CS Coursework</h3>
           <p class="project-description">
             Studying algorithms, database systems, and operating systems at FEU Tech.
@@ -45,6 +79,7 @@
         </div>
 
         <div class="project-card">
+          <div class="project-tag">In Progress</div>
           <h3 class="project-name">Currently Learning</h3>
           <p class="project-description">
             Exploring web development and building projects as I grow my skills.
@@ -56,17 +91,16 @@
     </div>
   </section>
 
-  <footer class="contact">
+  <!-- CONTACT -->
+  <footer class="contact" id="contact">
     <div class="container">
       <h2 class="section-title">Get in Touch</h2>
-      <p class="contact-email">
-        <a href="mailto:creshiaannegamier@gmail.com">creshiaannegamier@gmail.com</a>
-      </p>
+      <p class="contact-sub">I'm always open to new opportunities and connections!</p>
+      <a href="mailto:creshiaannegamier@gmail.com" class="btn btn-primary">Say Hello 👋</a>
       <div class="contact-links">
-        <a href="https://github.com/creshiaanne" class="btn btn-primary" target="_blank">GitHub</a>
-        <a href="#" class="btn btn-secondary" target="_blank">LinkedIn</a>
+        <a href="https://github.com/creshiaanne" target="_blank">GitHub</a>
       </div>
-      <p class="copyright">© 2026 Creshia Anne Garnier</p>
+      <p class="copyright">© 2026 Creshia Anne Garnier · Built with HTML & CSS</p>
     </div>
   </footer>
 
